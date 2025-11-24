@@ -1,0 +1,10 @@
+
+global:
+  resolve_timeout: 1m
+
+route:
+  receiver: 'default'
+
+receivers:
+- name: 'default'
+# Ici tu peux configurer email, Slack, webhook (facultatif pour le TP)
